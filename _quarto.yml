@@ -11,7 +11,7 @@ website:
   title: "Camilo Salgar"
   site-url: "https://camilosalgar.github.io"
   description: "Writing and projects by Camilo Salgar."
-  favicon: images/favicon.ico
+  favicon: favicon.ico
 
 format:
   html:
