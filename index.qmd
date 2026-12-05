@@ -14,7 +14,10 @@ Hi, I'm Camilo, an international student at Yale pursuing a double major in Appl
 ## Writing
 
 <ul class="works">
+<li><span class="d">December 2026</span><span><a href="https://yaledailynews.com/articles/the-paradoxical-yale-entrepreneur">The paradoxical Yale entrepreneur</a><span class="v"><a href="https://yaledailynews.com/author/camilo-salgar">Yale Daily News</a></span></span></li>
+<li><span class="d">October 2026</span><span><a href="https://yaledailynews.com/articles/the-fragmentary-yale-latin-american">The fragmentary Yale Latin American community</a><span class="v"><a href="https://yaledailynews.com/author/camilo-salgar">Yale Daily News</a></span></span></li>
 <li><span class="d">October 2026</span><span><a href="https://yale-herald.com/2026/10/04/the-student-is-at-risk/">The Student is at Risk</a><span class="v">Yale Herald</span></span></li>
+<li><span class="d">September 2026</span><span><a href="https://yaledailynews.com/articles/a-dancing-lesson-from-gustavo-dudamel">A dancing lesson from Gustavo Dudamel</a><span class="v"><a href="https://yaledailynews.com/author/camilo-salgar">Yale Daily News</a></span></span></li>
 <li><span class="d">April 2026</span><span><a href="essays/nietzsche-beyond-morality.pdf">Beyond Morality: Nietzsche's Non-Prescriptive Project</a><span class="v">Directed Studies, Yale</span></span></li>
 <li><span class="d">March 2026</span><span><a href="essays/tolstoy-aesthetic-transcendence.pdf">Aesthetic Transcendence: Tolstoy's Meaning Beyond Particularity</a><span class="v">Directed Studies, Yale</span></span></li>
 <li><span class="d">February 2026</span><span><a href="essays/hegel-master-slave-dialectic.pdf">Questioning Hegel: Master-Slave Dialectic in Motion</a><span class="v">Directed Studies, Yale</span></span></li>
