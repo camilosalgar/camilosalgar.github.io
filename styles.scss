@@ -40,7 +40,11 @@ main.content, #quarto-content, .page-columns {
   margin: 4rem 0 1.25rem;
 }
 
-.intro { margin-bottom: 3.5rem; }
+.intro { margin-bottom: 1.25rem; }
+
+.resume { margin: 0 0 3.5rem; font-weight: 700; }
+.resume a { color: $ink; text-decoration: underline; text-underline-offset: 3px; }
+.resume a:hover { color: $muted; }
 
 h2 {
   font-size: 1.0625rem;

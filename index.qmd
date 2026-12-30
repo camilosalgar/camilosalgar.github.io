@@ -11,6 +11,8 @@ Camilo Salgar
 Hi, I'm Camilo, an international student at Yale pursuing a double major in Applied Mathematics and Philosophy. I grew up in Bogotá, Colombia.
 :::
 
+<p class="resume"><a href="CV.pdf">Résumé</a></p>
+
 ## Writing
 
 <ul class="works">
@@ -23,7 +25,9 @@ Hi, I'm Camilo, an international student at Yale pursuing a double major in Appl
 <li><span class="d">February 2026</span><span><a href="essays/hegel-master-slave-dialectic.pdf">Questioning Hegel: Master-Slave Dialectic in Motion</a><span class="v">Directed Studies, Yale</span></span></li>
 <li><span class="d">November 2025</span><span><a href="essays/tacitus-theatricality-imperial-rome.pdf">Theatricality of Imperial Rome: Counterproductive Persecution of Free Speech</a><span class="v">Directed Studies, Yale</span></span></li>
 <li><span class="d">October 2025</span><span><a href="https://yaledailynews.com/articles/salgar-sit-in-silence">Sit in Silence</a><span class="v"><a href="https://yaledailynews.com/author/camilo-salgar">Yale Daily News</a></span></span></li>
+<!-- Hidden: post no longer on Substack. To restore, fix the link and remove the comment marks.
 <li><span class="d">June 2025</span><span><a href="https://camilosalgar.substack.com/p/discurso-de-graduacion">Discurso de graduación</a><span class="v">Substack</span></span></li>
+-->
 </ul>
 
 ## Projects
@@ -37,5 +41,5 @@ Hi, I'm Camilo, an international student at Yale pursuing a double major in Appl
 <div class="contact">
 <a href="mailto:camilo.salgar@yale.edu">camilo.salgar@yale.edu</a>
 <a href="https://www.linkedin.com/in/camilo-salgar/">LinkedIn</a>
-<a href="https://camilosalgar.substack.com">Substack</a>
+<a href="https://thinkabilities.substack.com">Substack</a>
 </div>

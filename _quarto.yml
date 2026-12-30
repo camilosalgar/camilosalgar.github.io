@@ -4,6 +4,7 @@ project:
   render:
     - index.qmd
   resources:
+    - "CV.pdf"
     - "essays/*.pdf"
     - "research/*.pdf"
 
